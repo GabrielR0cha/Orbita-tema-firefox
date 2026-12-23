@@ -1,0 +1,24 @@
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+html, body { height: 100%; }
+body { overflow: hidden; background: var(--bg); color: var(--text); font: 16px/1.45 var(--font); }
+button, input { font: inherit; color: inherit; }
+svg { width: 28px; height: 28px; fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 8px; }
+#sky { position: fixed; inset: 0; width: 100%; height: 100%; }
+
+.top-left { position: fixed; z-index: 1; left: 28px; top: 18px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.center { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 24px 9vh; }
+.bottom { position: fixed; left: 0; right: 0; bottom: 0; padding: 30px 38px; display: flex; align-items: flex-end; justify-content: space-between; pointer-events: none; }
+.bottom > * { pointer-events: auto; }
+
+/* Detalhes que aparecem ao passar o mouse ou chegar com Tab. Com .pinned, ficam sempre. */
+.more { opacity: 0; transition: opacity .18s; }
+:is(:hover, :focus, .pinned) > .more { opacity: 1; }
+
+.open-settings { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); display: flex; align-items: center; gap: 8px; padding: 8px 14px; font-size: 14px; color: var(--muted); background: var(--card); border: 1px solid var(--line-soft); border-radius: 10px; cursor: pointer; }
+.open-settings:hover { color: var(--text); border-color: var(--accent); }
+.open-settings svg { width: 20px; height: 20px; }
+
+@media (max-width: 760px) { .bottom { padding: 20px 20px 84px; } }
+@media (prefers-reduced-motion: reduce) { .more { transition: none; } }

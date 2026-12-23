@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Início</title>
+<link rel="icon" href="../../assets/logo/dark.svg">
+<link rel="stylesheet" href="../../core/look.css">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="settings-panel.css">
+<link rel="stylesheet" href="../../features/index.css">
+<script src="../../core/boot.js"></script>
+<script type="module" src="home.js"></script>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<!-- Cada funcionalidade escolhe em qual região aparece. -->
+<div class="top-left" data-region="top-left"></div>
+<main class="center" data-region="center"></main>
+<footer class="bottom">
+  <div data-region="bottom-left"></div>
+  <div data-region="bottom-right"></div>
+</footer>
+<button id="open-settings" class="open-settings" type="button">Ajustes</button>
+
+<dialog id="settings" aria-labelledby="settings-title">
+  <div class="sheet">
+    <header><h1 id="settings-title">Ajustes</h1><button id="close-settings" type="button">Fechar</button></header>
+    <div id="sections"></div>
+    <button id="reset" type="button">Restaurar padrão</button>
+    <p class="hint">Restaurar não apaga sua cidade nem suas notas. Clima: Open-Meteo.com</p>
+  </div>
+</dialog>
+</body>
+</html>
