@@ -1,0 +1,19 @@
+@font-face { font-family: "Outfit"; src: url(../assets/fonts/outfit.woff2); font-weight: 100 900; }
+@font-face { font-family: "Exo 2"; src: url(../assets/fonts/exo-2.woff2); font-weight: 100 900; }
+@font-face { font-family: "JetBrains Mono"; src: url(../assets/fonts/jetbrains-mono.woff2); font-weight: 100 800; }
+:root { --font: "Outfit", system-ui, sans-serif; }
+:root[data-font="exo"] { --font: "Exo 2", system-ui, sans-serif; }
+:root[data-font="mono"] { --font: "JetBrains Mono", ui-monospace, monospace; }
+
+:root {
+  color-scheme: dark;
+  --bg: #020306; --text: #e6edf7; --muted: #a9b9cf; --card: #070b13; --sheet: #080c15; --field: #04060b;
+  --line: #2a3a54; --line-soft: #1e2b42; --accent: #a3b4ca; --select: #141c29;
+  --logo-orbit: #91abc9; --logo-star: #e6edf7;
+}
+:root[data-mode="light"] {
+  color-scheme: light;
+  --bg: #eef2f7; --text: #141c29; --muted: #4a5b72; --card: #fbfcfe; --sheet: #f7f9fc; --field: #ffffff;
+  --line: #b9c6d7; --line-soft: #d0dae6; --accent: #4d6685; --select: #d6e0ec;
+  --logo-orbit: #47668e; --logo-star: #141c29;
+}
