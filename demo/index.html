@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Órbita: experimente no navegador</title>
+<meta name="description" content="Demonstração da Órbita, extensão para Firefox com céu animado e troca rápida de abas.">
+<link rel="icon" id="favicon" href="src/assets/logo/dark.svg">
+<link rel="stylesheet" href="src/core/look.css">
+<link rel="stylesheet" href="demo.css">
+<script type="module" src="demo.js"></script>
+</head>
+<body>
+<header>
+  <svg class="logo" viewBox="0 0 1210 480" role="img" aria-label="Órbita"><use class="orbit" href="src/assets/logo/wordmark.svg#orbit"/><use class="star" href="src/assets/logo/wordmark.svg#star"/></svg>
+  <a href="#instalar">Instalar no Firefox</a>
+</header>
+
+<main>
+  <h1>Troque de aba sem tirar a mão do teclado</h1>
+  <p class="lead">A Órbita é uma extensão para Firefox. Esta janela roda o código dela, com abas de mentira: pode mexer à vontade.</p>
+
+  <div class="stage">
+    <div id="browser">
+      <div id="bars">
+        <div id="tabs" role="tablist" aria-label="Abas da demonstração"></div>
+        <div class="toolbar">
+          <span id="address"></span>
+          <button id="panel-button" type="button" aria-label="Painel de abas"><svg viewBox="0 0 480 480" aria-hidden="true"><use class="orbit" href="src/assets/logo/wordmark.svg#orbit"/><use class="star" href="src/assets/logo/wordmark.svg#star"/></svg></button>
+        </div>
+      </div>
+      <div class="view">
+        <iframe id="home" title="Página inicial da Órbita"></iframe>
+        <div id="page" hidden><h2 id="page-title"></h2><p>Aqui estaria o site aberto nesta aba.</p></div>
+        <iframe id="panel" name="panel" title="Painel de abas" hidden></iframe>
+      </div>
+    </div>
+
+    <section class="tasks" aria-labelledby="try">
+      <h2 id="try">Experimente</h2>
+      <ol>
+        <li data-task="next"><p>Vá para a próxima aba</p><button type="button" data-run="next"><kbd>Alt</kbd><kbd>Shift</kbd><kbd>→</kbd></button></li>
+        <li data-task="number"><p>Pule direto para a aba 3</p><button type="button" data-run="number" data-value="3"><kbd>Alt</kbd><kbd>Shift</kbd><kbd>3</kbd></button></li>
+        <li data-task="panel"><p>Abra o painel e digite um número</p><button type="button" data-run="panel"><kbd>Alt</kbd><kbd>Shift</kbd><kbd>↑</kbd></button></li>
+        <li data-task="mode"><p>Mude entre claro e escuro</p><button type="button" data-run="settings">Abrir ajustes</button></li>
+      </ol>
+      <p id="message" aria-live="polite">Use o teclado ou clique nas teclas.</p>
+    </section>
+  </div>
+
+  <section id="instalar">
+    <h2>Instalar no Firefox</h2>
+    <p>Precisa do Firefox 140 ou mais novo, no computador.</p>
+    <ol class="steps">
+      <li>No repositório, clique em <b>Code</b>, depois em <b>Download ZIP</b>, e extraia o arquivo.</li>
+      <li>No Firefox, abra <code>about:debugging#/runtime/this-firefox</code>.</li>
+      <li>Clique em <b>Carregar extensão temporária</b> e escolha o arquivo <code>src/manifest.json</code>.</li>
+      <li>Abra uma nova aba, aceite manter a mudança e clique em <b>Definir cidade</b>.</li>
+    </ol>
+    <p>Carregada assim, ela sai quando o Firefox fecha. O README explica como instalar de vez e como mostrar os dados do computador.</p>
+  </section>
+</main>
+<footer>Clima por <a href="https://open-meteo.com">Open-Meteo</a>. CPU, memória e bateria são valores simulados nesta página.</footer>
+</body>
+</html>
