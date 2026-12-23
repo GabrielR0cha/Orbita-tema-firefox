@@ -1,0 +1,132 @@
+{
+  "manifest_version": 3,
+  "name": "Órbita",
+  "version": "1.7.0",
+  "description": "Estrelas e meteoros em modo claro ou escuro, página inicial com clima e computador, e troca de abas por setas ou número.",
+  "permissions": [
+    "tabs",
+    "theme",
+    "storage",
+    "search",
+    "nativeMessaging"
+  ],
+  "icons": {
+    "48": "assets/logo/icon.svg",
+    "96": "assets/logo/icon.svg"
+  },
+  "background": {
+    "scripts": [
+      "background/index.js"
+    ],
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Órbita: painel de abas",
+    "default_popup": "pages/panel/panel.html",
+    "default_icon": "assets/logo/dark.svg",
+    "default_area": "navbar",
+    "theme_icons": [
+      {
+        "light": "assets/logo/dark.svg",
+        "dark": "assets/logo/light.svg",
+        "size": 16
+      },
+      {
+        "light": "assets/logo/dark.svg",
+        "dark": "assets/logo/light.svg",
+        "size": 32
+      }
+    ]
+  },
+  "commands": {
+    "previous-tab": {
+      "suggested_key": {
+        "default": "Alt+Shift+Left"
+      },
+      "description": "Ir para a aba da esquerda"
+    },
+    "next-tab": {
+      "suggested_key": {
+        "default": "Alt+Shift+Right"
+      },
+      "description": "Ir para a aba da direita"
+    },
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+Up"
+      },
+      "description": "Abrir o painel de abas numeradas"
+    },
+    "tab-1": {
+      "suggested_key": {
+        "default": "Alt+Shift+1"
+      },
+      "description": "Ir para a aba 1"
+    },
+    "tab-2": {
+      "suggested_key": {
+        "default": "Alt+Shift+2"
+      },
+      "description": "Ir para a aba 2"
+    },
+    "tab-3": {
+      "suggested_key": {
+        "default": "Alt+Shift+3"
+      },
+      "description": "Ir para a aba 3"
+    },
+    "tab-4": {
+      "suggested_key": {
+        "default": "Alt+Shift+4"
+      },
+      "description": "Ir para a aba 4"
+    },
+    "tab-5": {
+      "suggested_key": {
+        "default": "Alt+Shift+5"
+      },
+      "description": "Ir para a aba 5"
+    },
+    "tab-6": {
+      "suggested_key": {
+        "default": "Alt+Shift+6"
+      },
+      "description": "Ir para a aba 6"
+    },
+    "tab-7": {
+      "suggested_key": {
+        "default": "Alt+Shift+7"
+      },
+      "description": "Ir para a aba 7"
+    },
+    "tab-8": {
+      "suggested_key": {
+        "default": "Alt+Shift+8"
+      },
+      "description": "Ir para a aba 8"
+    },
+    "tab-9": {
+      "suggested_key": {
+        "default": "Alt+Shift+9"
+      },
+      "description": "Ir para a aba 9"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "orbita@gabe.dev",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "locationInfo"
+        ]
+      }
+    }
+  },
+  "chrome_url_overrides": {
+    "newtab": "pages/home/home.html"
+  },
+  "chrome_settings_overrides": {
+    "homepage": "pages/home/home.html"
+  }
+}
