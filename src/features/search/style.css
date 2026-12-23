@@ -1,0 +1,4 @@
+.feature-search { width: min(460px, 100%); margin-top: 36px; }
+.feature-search input { width: 100%; padding: 13px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.feature-search input::placeholder { color: var(--muted); }
+.feature-search input:focus { outline: none; border-color: var(--accent); }
