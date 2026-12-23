@@ -1,0 +1,6 @@
+.feature-notes { width: min(260px, calc(100vw - 56px)); }
+.feature-notes label { font-size: 14px; color: var(--muted); }
+.feature-notes textarea { display: block; width: calc(100% + 22px); height: 150px; margin: 4px -11px 0; padding: 8px 10px; resize: none; font: inherit; font-size: 15px; color: var(--text); background: none; border: 1px solid transparent; border-radius: 8px; }
+.feature-notes textarea::placeholder { color: var(--muted); }
+.feature-notes textarea:hover { border-color: var(--line-soft); }
+.feature-notes textarea:focus { outline: none; background: var(--card); border-color: var(--accent); }
