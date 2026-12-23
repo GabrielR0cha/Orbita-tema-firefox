@@ -1,0 +1,3 @@
+.feature-logo svg { display: block; width: auto; height: 52px; stroke: none; }
+.feature-logo .orbit { fill: var(--logo-orbit); }
+.feature-logo .star { fill: var(--logo-star); }
