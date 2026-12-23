@@ -1,0 +1,5 @@
+.feature-computer dl { display: grid; grid-template-columns: auto auto; gap: 0 24px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.feature-computer dt { color: var(--muted); }
+.feature-computer dd { margin: 0; text-align: right; }
+.feature-computer .bar { grid-column: 1 / -1; height: 3px; margin: 3px 0 5px; border-radius: 2px; background: var(--line-soft); }
+.feature-computer .bar span { display: block; height: 100%; border-radius: 2px; background: var(--accent); }
