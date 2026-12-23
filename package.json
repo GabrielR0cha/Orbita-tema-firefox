@@ -1,0 +1,32 @@
+{
+  "name": "orbita",
+  "version": "1.7.0",
+  "private": true,
+  "description": "Extensão para Firefox: céu animado, página inicial e troca rápida de abas.",
+  "type": "module",
+  "scripts": {
+    "start": "web-ext run",
+    "lint": "eslint . && web-ext lint",
+    "test": "node --test",
+    "build": "web-ext build --overwrite-dest",
+    "check": "npm run lint && npm test && npm run build",
+    "demo": "node tools/build-demo.js --serve",
+    "new-feature": "node tools/new-feature.js"
+  },
+  "webExt": {
+    "sourceDir": "src",
+    "artifactsDir": "dist",
+    "build": {
+      "filename": "orbita-{version}.zip"
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "web-ext": "^10.10.0"
+  }
+}
