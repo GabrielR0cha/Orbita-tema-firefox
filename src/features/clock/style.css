@@ -1,0 +1,3 @@
+.feature-clock { text-align: center; }
+.feature-clock time { display: block; font-size: clamp(72px, 13vw, 148px); font-weight: 250; line-height: 1; font-variant-numeric: tabular-nums; }
+.feature-clock p { margin-top: 10px; font-size: 18px; color: var(--muted); }
