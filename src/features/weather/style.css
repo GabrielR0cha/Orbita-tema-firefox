@@ -1,0 +1,18 @@
+.feature-weather .forecast { display: flex; flex-direction: column-reverse; }
+.feature-weather .now { display: flex; align-items: center; gap: 14px; }
+.feature-weather .now svg { width: 34px; height: 34px; }
+.feature-weather .temperature { font-size: 28px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.feature-weather .text { font-size: 14px; color: var(--muted); }
+.feature-weather ol { list-style: none; display: flex; gap: 26px; padding: 0 0 18px; font-size: 14px; color: var(--muted); }
+.feature-weather li { text-align: center; }
+.feature-weather li svg { display: block; width: 24px; height: 24px; margin: 4px auto; }
+.feature-weather li b { font-weight: 400; color: var(--text); }
+.feature-weather > button { padding: 8px 14px; font-size: 14px; color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: 10px; cursor: pointer; }
+@media (max-width: 760px) { .feature-weather ol { gap: 14px; } }
+
+/* Nos ajustes */
+.line { display: flex; gap: 8px; margin-top: 4px; }
+.city-form { margin-top: 8px; }
+#city { flex: 1; min-width: 0; padding: 8px 12px; background: var(--field); border: 1px solid var(--line); border-radius: 8px; }
+.results { display: grid; gap: 6px; margin-top: 8px; }
+.sheet .results button { text-align: left; }
