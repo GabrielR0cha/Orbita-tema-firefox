@@ -11,7 +11,7 @@
 ![Versão 1.7.0](https://img.shields.io/badge/vers%C3%A3o-1.7.0-47668e)
 ![Sem telemetria](https://img.shields.io/badge/telemetria-nenhuma-47668e)
 
-### [▶ Experimente no navegador, sem instalar](https://SEU_USUARIO.github.io/orbita/)
+### [▶ Experimente no navegador, sem instalar](https://gabrielr0cha.github.io/Orbita-tema-firefox/)
 
 [Instalar](#instalar) · [Atalhos](#atalhos) · [Personalizar](#personalizar) · [Dúvidas](#dúvidas) · [Desenvolver](#desenvolver)
 
@@ -30,35 +30,23 @@
 
 ## Instalar
 
-Precisa do Firefox 140 ou mais novo, no computador. Leva uns dois minutos.
+Precisa do Firefox 140 ou mais novo, no computador. A extensão é assinada pela Mozilla e continua
+instalada depois de fechar o navegador.
 
-1. Baixe o projeto em **Code → Download ZIP** e extraia.
-2. No Firefox, abra `about:debugging#/runtime/this-firefox`.
-3. Clique em **Carregar extensão temporária** e escolha o arquivo `src/manifest.json`.
-4. Abra uma nova aba, aceite manter a mudança e clique em **Definir cidade**.
+1. No Firefox, abra a [versão mais recente](https://github.com/GabrielR0cha/Orbita-tema-firefox/releases/latest) e clique no arquivo `.xpi`.
+2. Confirme em **Adicionar**.
+3. Abra uma nova aba, aceite manter a mudança e clique em **Definir cidade**.
 
 > [!NOTE]
-> Carregada assim, a extensão sai quando o Firefox fecha.
-
-<details>
-<summary><b>Instalar de vez</b></summary>
-<br>
-
-O Firefox só mantém extensões assinadas pela Mozilla. A assinatura é gratuita:
-
-1. Troque o id em `src/manifest.json` (`gecko.id`) e em `native/orbita_computador.py` (`EXTENSION`) por um seu. Cada id pertence a uma única conta.
-2. Com o [Node](https://nodejs.org) 22 ou mais novo, rode `npm install` e `npm run build`.
-3. Em [addons.mozilla.org](https://addons.mozilla.org/developers/), envie o `.zip` de `dist/` e escolha a distribuição **por conta própria**.
-4. Baixe o `.xpi` assinado e abra no Firefox.
-
-</details>
+> Se o arquivo só for baixado, abra `about:addons` → engrenagem → **Instalar extensão de um arquivo**.
 
 <details>
 <summary><b>Mostrar CPU, memória, disco e bateria</b> (opcional)</summary>
 <br>
 
 O Firefox não deixa extensões lerem esses dados. Um pequeno programa em Python faz a leitura no seu
-computador, e só enquanto a home está visível. Na pasta do projeto:
+computador, e só enquanto a home está visível. Baixe o projeto em **Code → Download ZIP**, extraia e, na
+pasta dele, rode:
 
 **Windows**, no PowerShell:
 
@@ -190,8 +178,7 @@ Cada parte da home fica em uma pasta própria. Para criar uma nova, já com liga
 npm run new-feature frase-do-dia "Frase do dia"
 ```
 
-A organização do código e o passo a passo estão em [docs/architecture.md](docs/architecture.md). As
-mudanças de cada versão, no [CHANGELOG](CHANGELOG.md).
+A organização do código e o passo a passo estão em [docs/architecture.md](docs/architecture.md).
 
 ## Créditos
 
