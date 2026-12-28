@@ -96,6 +96,7 @@ Clique em **Novo favorito**, no alto da home, e escolha o endereço, o tipo (est
 gasoso ou lua), a cor e o tamanho. Cabem 12.
 
 - **Mover:** arraste, ou use <kbd>Shift</kbd> e as setas com o favorito em foco.
+- **Translação:** eles giram devagar em volta do relógio e param sob o mouse. A velocidade fica nos ajustes.
 - **Editar ou apagar:** passe o mouse sobre ele e clique no lápis.
 
 ## Personalizar
@@ -111,7 +112,7 @@ Clique em **Ajustes**, na parte de baixo da home. As mudanças aparecem na hora.
 | Seção | Opções |
 |---|---|
 | **Clima** | Cidade, mostrar ou não, previsão de 3 dias sempre visível |
-| **Favoritos** | Mostrar ou não, nomes sempre visíveis |
+| **Favoritos** | Mostrar ou não, nomes sempre visíveis, velocidade da translação |
 | **Aparência** | Modo automático, claro ou escuro; 3 fontes; 3 cores; tema nas barras do Firefox |
 | **Céu** | Movimento e quantidade de estrelas; frequência e velocidade dos meteoros |
 | **Na home** | Logo, data, segundos, busca, notas, computador |

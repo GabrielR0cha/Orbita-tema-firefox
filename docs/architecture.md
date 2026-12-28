@@ -36,7 +36,7 @@ Cada pasta em `features/` tem um `index.js` que exporta este objeto, e um `style
 | Campo | Para que serve |
 |---|---|
 | `id` | Nome único, igual ao da pasta. A raiz recebe a classe `feature-<id>` |
-| `region` | Onde aparece: `top-left`, `center`, `sky` (a tela toda), `bottom-left` ou `bottom-right` |
+| `region` | Onde aparece: `top-left`, `center`, `sky` (a tela toda, atrás do centro), `bottom-left` ou `bottom-right` |
 | `enabledBy` | Chave do ajuste que liga e desliga. Sem ela, fica sempre ligada |
 | `settings` | Ajustes. A central é desenhada a partir deles |
 | `mount({ root, openSettings })` | Monta o conteúdo em `root` e devolve os métodos abaixo |

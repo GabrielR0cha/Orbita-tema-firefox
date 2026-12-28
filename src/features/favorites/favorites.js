@@ -1,4 +1,5 @@
 // Dados dos favoritos, sem tocar na página: opções, endereço, posição e leitura do que foi salvo.
+import { angleBetween, pointAt } from "./orbit.js";
 
 export const MAX_FAVORITES = 12;
 
@@ -7,9 +8,8 @@ export const COLORS = [["gold", "Dourado"], ["coral", "Coral"], ["rose", "Rosa"]
   ["blue", "Azul"], ["cyan", "Ciano"], ["green", "Verde"], ["silver", "Prata"]];
 export const SIZES = [["small", "Pequeno"], ["medium", "Médio"], ["large", "Grande"]];
 
-// Lugares livres da home, em fração da tela: longe do relógio, do clima e do computador.
-const SLOTS = [[0.80, 0.26], [0.24, 0.40], [0.66, 0.15], [0.86, 0.50], [0.15, 0.54], [0.36, 0.14],
-  [0.80, 0.73], [0.27, 0.72], [0.51, 0.11], [0.93, 0.34], [0.06, 0.68], [0.62, 0.78]];
+// Doze lugares em volta do relógio, a 30 graus um do outro e em duas distâncias. A ordem espalha os primeiros.
+const SLOTS = [11, 6, 2, 9, 4, 0, 7, 3, 10, 5, 1, 8].map(i => pointAt(i * Math.PI / 6, i % 2 ? 0.43 : 0.36));
 
 const has = (options, value) => options.some(([id]) => id === value);
 const pick = (options, value, fallback) => has(options, value) ? value : fallback;
@@ -29,11 +29,10 @@ export function normalizeUrl(text) {
 
 export const siteName = url => new URL(url).hostname.replace(/^www\./, "");
 
-/** Primeiro lugar livre ou, se não houver, o mais afastado dos outros. */
+/** Primeiro lugar livre ou, se não houver, o mais afastado. Conta o ângulo, que não muda enquanto giram. */
 export function freePosition(favorites) {
-  const room = ([x, y]) => Math.min(...favorites.map(f => Math.hypot(f.x - x, f.y - y)));
-  const [x, y] = SLOTS.find(slot => room(slot) > 0.1) ?? SLOTS.reduce((a, b) => room(b) > room(a) ? b : a);
-  return { x, y };
+  const room = slot => Math.min(...favorites.map(f => angleBetween(f, slot)));
+  return { ...(SLOTS.find(slot => room(slot) > 0.42) ?? SLOTS.reduce((a, b) => room(b) > room(a) ? b : a)) };
 }
 
 /** Sugestão para o próximo favorito, variando tipo e cor. */

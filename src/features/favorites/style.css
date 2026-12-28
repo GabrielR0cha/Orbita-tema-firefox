@@ -1,6 +1,6 @@
 .feature-favorites { position: absolute; inset: 0; }
-.feature-favorites ul { list-style: none; padding: 0; }
-.feature-favorites li { position: absolute; left: calc(var(--x) * 100%); top: calc(var(--y) * 100%); transform: translate(-50%, -50%); pointer-events: auto; }
+.feature-favorites ul { position: absolute; inset: 0; container-type: size; list-style: none; padding: 0; }
+.feature-favorites li { position: absolute; left: 0; top: 0; transform: translate(calc(var(--x) * 100cqw - 50%), calc(var(--y) * 100cqh - 50%)); pointer-events: auto; }
 .feature-favorites li:is(:hover, :focus-within) { z-index: 1; }
 .feature-favorites a { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 10px 14px; color: var(--text); text-decoration: none; touch-action: none; user-select: none; }
 .feature-favorites .name { max-width: 130px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14px; opacity: 0; transition: opacity .18s; }
@@ -97,7 +97,7 @@ a:is(:hover, :focus-visible) > .body { scale: 1.12; --glow: 75%; }
 
 /* Sem espaço ao redor do relógio, os favoritos viram uma fila acima do rodapé. */
 @media (max-width: 760px) {
-  .feature-favorites ul { position: absolute; left: 0; right: 0; bottom: 180px; display: flex; overflow-x: auto; padding: 12px 20px; pointer-events: auto; }
+  .feature-favorites ul { container-type: normal; top: auto; bottom: 180px; display: flex; overflow-x: auto; padding: 12px 20px; pointer-events: auto; }
   .feature-favorites li { position: relative; left: auto; top: auto; flex: none; transform: none; }
   .feature-favorites li:first-child { margin-left: auto; } .feature-favorites li:last-child { margin-right: auto; }
   .feature-favorites .edit { top: 0; right: 0; }
