@@ -7,4 +7,6 @@
   <symbol id="storm" viewBox="0 0 24 24"><path d="M7 14.5a4 4 0 0 1-.5-7.97 5.5 5.5 0 0 1 10.700 1A3.5 3.5 0 0 1 17 14.5M13 12l-3 4.5h4L11 21"/></symbol>
   <symbol id="snow" viewBox="0 0 24 24"><path d="M7 14.5a4 4 0 0 1-.5-7.97 5.5 5.5 0 0 1 10.700 1A3.5 3.5 0 0 1 17 14.5zM8 18.5h.01M12 18.5h.01M16 18.5h.01M10 21h.01M14 21h.01"/></symbol>
   <symbol id="gear" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="pencil" viewBox="0 0 24 24"><path d="M5 19l1-4L16.500 4.500l3 3L9 18z"/></symbol>
 </svg>

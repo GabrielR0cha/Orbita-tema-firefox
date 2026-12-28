@@ -8,6 +8,7 @@
 
 export const SECTIONS = [
   { id: "weather", title: "Clima" },
+  { id: "favorites", title: "Favoritos" },
   { id: "look", title: "Aparência" },
   { id: "sky", title: "Céu" },
   { id: "home", title: "Na home" }

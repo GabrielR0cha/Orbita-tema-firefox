@@ -21,7 +21,7 @@ writeFileSync(new URL("index.js", folder), `import { el } from "../../core/dom.j
 
 export default {
   id: ${JSON.stringify(id)},
-  region: "center", // "top-left", "center", "bottom-left" ou "bottom-right"
+  region: "center", // "top-left", "center", "sky", "bottom-left" ou "bottom-right"
   enabledBy: "show${pascal}",
   settings: [
     { section: "home", key: "show${pascal}", type: "switch", label: ${JSON.stringify(title)}, default: true }

@@ -13,7 +13,7 @@
 
 ### [▶ Experimente no navegador, sem instalar](https://gabrielr0cha.github.io/Orbita-tema-firefox/)
 
-[Instalar](#instalar) · [Atalhos](#atalhos) · [Personalizar](#personalizar) · [Dúvidas](#dúvidas) · [Desenvolver](#desenvolver)
+[Instalar](#instalar) · [Atalhos](#atalhos) · [Favoritos](#favoritos) · [Personalizar](#personalizar) · [Dúvidas](#dúvidas) · [Desenvolver](#desenvolver)
 
 <img src="docs/images/demo.gif" alt="Troca de abas por seta, por número e pelo painel, seguida da mudança para o modo claro" width="900">
 
@@ -25,6 +25,7 @@
 |---|---|
 | **Abas pelo teclado** | Vá para a aba ao lado, pule para um número ou abra uma lista numerada |
 | **Página inicial limpa** | Relógio, busca, clima, notas e dados do computador. Mostre só o que quiser |
+| **Favoritos no céu** | Seus sites viram estrelas, planetas e luas, com a cor e o tamanho que você escolher |
 | **Céu animado** | Estrelas e meteoros na home, no painel e nas barras do Firefox |
 | **Claro ou escuro** | Escolha um modo ou deixe seguir o sistema |
 
@@ -89,6 +90,14 @@ Se o Windows não reconhecer `py`, instale o Python com `winget install Python.P
 
 Para trocar as teclas: `about:addons` → engrenagem → **Gerenciar atalhos de extensões**.
 
+## Favoritos
+
+Clique em **Novo favorito**, no alto da home, e escolha o endereço, o tipo (estrela, planeta, com anéis,
+gasoso ou lua), a cor e o tamanho. Cabem 12.
+
+- **Mover:** arraste, ou use <kbd>Shift</kbd> e as setas com o favorito em foco.
+- **Editar ou apagar:** passe o mouse sobre ele e clique no lápis.
+
 ## Personalizar
 
 Clique em **Ajustes**, na parte de baixo da home. As mudanças aparecem na hora.
@@ -102,6 +111,7 @@ Clique em **Ajustes**, na parte de baixo da home. As mudanças aparecem na hora.
 | Seção | Opções |
 |---|---|
 | **Clima** | Cidade, mostrar ou não, previsão de 3 dias sempre visível |
+| **Favoritos** | Mostrar ou não, nomes sempre visíveis |
 | **Aparência** | Modo automático, claro ou escuro; 3 fontes; 3 cores; tema nas barras do Firefox |
 | **Céu** | Movimento e quantidade de estrelas; frequência e velocidade dos meteoros |
 | **Na home** | Logo, data, segundos, busca, notas, computador |
@@ -116,7 +126,7 @@ Clique em **Ajustes**, na parte de baixo da home. As mudanças aparecem na hora.
 
 O nome da cidade que você busca e as coordenadas aproximadas dela (cerca de 1 km) vão para a
 [Open-Meteo](https://open-meteo.com), que devolve a previsão. O que você digita na busca vai para o
-buscador configurado no seu Firefox. Notas e ajustes ficam só no navegador. Não há telemetria.
+buscador configurado no seu Firefox. Notas, favoritos e ajustes ficam só no navegador. Não há telemetria.
 
 </details>
 

@@ -3,7 +3,7 @@ dialog { width: min(400px, 100vw); height: 100vh; max-width: none; max-height: n
 dialog::backdrop { background: none; }
 body.settings-open .open-settings { visibility: hidden; }
 @media (min-width: 900px) {
-  body.settings-open :is(.center, .bottom) { right: 400px; }
+  body.settings-open :is(.center, .sky-layer, .bottom) { right: 400px; }
 }
 .sheet { padding: 22px 24px 28px; }
 .sheet header { display: flex; align-items: center; justify-content: space-between; }

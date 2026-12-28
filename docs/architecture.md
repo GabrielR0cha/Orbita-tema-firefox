@@ -36,7 +36,7 @@ Cada pasta em `features/` tem um `index.js` que exporta este objeto, e um `style
 | Campo | Para que serve |
 |---|---|
 | `id` | Nome único, igual ao da pasta. A raiz recebe a classe `feature-<id>` |
-| `region` | Onde aparece: `top-left`, `center`, `bottom-left` ou `bottom-right` |
+| `region` | Onde aparece: `top-left`, `center`, `sky` (a tela toda), `bottom-left` ou `bottom-right` |
 | `enabledBy` | Chave do ajuste que liga e desliga. Sem ela, fica sempre ligada |
 | `settings` | Ajustes. A central é desenhada a partir deles |
 | `mount({ root, openSettings })` | Monta o conteúdo em `root` e devolve os métodos abaixo |
@@ -71,7 +71,7 @@ apague a pasta e as linhas dela em `features/index.js` e `features/index.css`.
   options: [["space", "Espaço"], ["code", "Código"]] }
 ```
 
-- `section`: `weather`, `look`, `sky` ou `home`. Para criar outra, acrescente em `SECTIONS`, em `core/settings.js`.
+- `section`: `weather`, `favorites`, `look`, `sky` ou `home`. Para criar outra, acrescente em `SECTIONS`, em `core/settings.js`.
 - `sub: true` recua o item, para algo que depende do anterior.
 - Não renomeie uma `key` já publicada: quem usa perderia o ajuste.
 
