@@ -8,7 +8,10 @@ svg { width: 28px; height: 28px; fill: none; stroke: var(--accent); stroke-width
 #sky { position: fixed; inset: 0; width: 100%; height: 100%; }
 
 .top-left { position: fixed; z-index: 1; left: 28px; top: 18px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
-.center { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 24px 9vh; }
+.center { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 24px 9vh; pointer-events: none; }
+.center :is(a, button, input, textarea, select, [tabindex]) { pointer-events: auto; }
+/* Cobre a tela toda, atrás do centro; só o que a funcionalidade marcar recebe o mouse. */
+.sky-layer { position: fixed; inset: 0; pointer-events: none; }
 .bottom { position: fixed; left: 0; right: 0; bottom: 0; padding: 30px 38px; display: flex; align-items: flex-end; justify-content: space-between; pointer-events: none; }
 .bottom > * { pointer-events: auto; }
 

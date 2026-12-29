@@ -6,6 +6,7 @@ import search from "./search/index.js";
 import weather from "./weather/index.js";
 import notes from "./notes/index.js";
 import computer from "./computer/index.js";
+import favorites from "./favorites/index.js";
 
 export const FEATURES = [
   logo,
@@ -13,5 +14,6 @@ export const FEATURES = [
   search,
   weather,
   notes,
-  computer
+  computer,
+  favorites
 ];

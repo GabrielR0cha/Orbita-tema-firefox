@@ -60,6 +60,14 @@
     tabs: demo.tabsApi
   };
 
+  // Os favoritos são links de verdade: aqui, abrir um tiraria a home da janela simulada.
+  addEventListener("click", event => {
+    const link = event.target.closest?.("a[href^=http]");
+    if (!link || event.defaultPrevented) return;
+    event.preventDefault();
+    demo.say(`No Firefox, isto abriria ${link.hostname}.`);
+  });
+
   // Atalhos e fechamento do painel passam para a janela simulada.
   addEventListener("keydown", event => demo.shortcut(event), true);
   if (window.name === "panel") window.close = () => demo.closePanel();

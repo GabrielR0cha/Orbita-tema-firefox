@@ -8,7 +8,14 @@ const STORE = "orbita-demo";
 const read = () => JSON.parse(localStorage.getItem(STORE) ?? "{}");
 
 if (!localStorage.getItem(STORE)) {
-  localStorage.setItem(STORE, JSON.stringify({ city: { name: "São Paulo", latitude: -23.55, longitude: -46.63 } }));
+  localStorage.setItem(STORE, JSON.stringify({
+    city: { name: "São Paulo", latitude: -23.55, longitude: -46.63 },
+    favorites: [
+      { id: "1", name: "Música", url: "https://musica.example/", type: "ringed", color: "gold", size: "large", x: 0.8, y: 0.28 },
+      { id: "2", name: "Código", url: "https://codigo.example/", type: "star", color: "blue", size: "medium", x: 0.22, y: 0.4 },
+      { id: "3", name: "E-mail", url: "https://email.example/", type: "gas", color: "coral", size: "medium", x: 0.6, y: 0.14 }
+    ]
+  }));
 }
 
 // ---------- abas ----------
